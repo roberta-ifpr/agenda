@@ -108,7 +108,7 @@ Após salvar, o **Maven** fará o download automático do driver.
 **Dica:**  
 Se você estiver usando o **VSCode**, pode abrir o terminal integrado e rodar o programa diretamente com:
 ```bash
-mvn compile exec:java -Dexec.mainClass="br.edu.ifpr.agenda.view.MainView"
+mvn compile exec:java -Dexec.mainClass="br.edu.ifpr.agenda.view.Main"
 ```
 ---
 
