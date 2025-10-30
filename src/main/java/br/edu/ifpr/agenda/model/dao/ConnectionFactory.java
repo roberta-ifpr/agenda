@@ -1,4 +1,4 @@
-package br.edu.ifpr.model.dao;
+package br.edu.ifpr.agenda.model.dao;
 
 import java.sql.Connection;
 import java.sql.DriverManager;
@@ -15,7 +15,7 @@ public class ConnectionFactory {
     public static Connection getConnection(){
         if (conexao == null){
             String url = "jdbc:mysql://localhost:3306/agenda";
-            String user = "root";
+            String user = "root"; 
             String password = "root";
             try {
                 conexao = DriverManager.getConnection(url, user, password);

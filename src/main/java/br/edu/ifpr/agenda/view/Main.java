@@ -1,7 +1,7 @@
-package br.edu.ifpr;
+package br.edu.ifpr.agenda.view;
 
-import br.edu.ifpr.controller.ContatoController;
-import br.edu.ifpr.model.Contato;
+import br.edu.ifpr.agenda.controller.ContatoController;
+import br.edu.ifpr.agenda.model.Contato;
 
 public class Main {
     public static void main(String[] args) {
@@ -9,9 +9,9 @@ public class Main {
         Contato contato = new Contato();
         ContatoController controller = new ContatoController();
 
-        contato.setNome("Luke Skywalker");
+        contato.setNome("Mestre Yoda");
         contato.setCelular("(45)99999-9999");
-        contato.setEmail("lskywalker.gmail.com");
+        contato.setEmail("yodamaster.gmail.com");
         controller.cadastrarContato(contato);
         
     }

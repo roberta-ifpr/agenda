@@ -1,7 +1,7 @@
-package br.edu.ifpr.controller;
+package br.edu.ifpr.agenda.controller;
 
-import br.edu.ifpr.model.Contato;
-import br.edu.ifpr.model.dao.ContatoDAO;
+import br.edu.ifpr.agenda.model.Contato;
+import br.edu.ifpr.agenda.model.dao.ContatoDAO;
 
 public class ContatoController {
     ContatoDAO dao;

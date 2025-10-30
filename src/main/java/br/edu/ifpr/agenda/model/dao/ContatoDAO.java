@@ -1,10 +1,10 @@
-package br.edu.ifpr.model.dao;
+package br.edu.ifpr.agenda.model.dao;
 
 import java.sql.Connection;
 import java.sql.PreparedStatement;
 import java.sql.SQLException;
 
-import br.edu.ifpr.model.Contato;
+import br.edu.ifpr.agenda.model.Contato;
 
 public class ContatoDAO {
     public void insert(Contato contato) {
